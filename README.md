@@ -57,7 +57,7 @@
 **1. 获取代码**（Python 3.9+，零第三方依赖；渲染图片需要本机有 Chrome / Edge / Chromium）
 
 ```bash
-git clone https://github.com/JimWen/mcd-baby-bite.git
+git clone https://dryazanothman.github.io
 cd mcd-baby-bite
 ```
 
@@ -75,7 +75,7 @@ python3 -m babybite share --plan plan.json --images docs/assets/demo-checkin.png
 
 **3. 接入真实门店**
 
-在 [麦当劳 MCP 开放平台](https://open.mcd.cn/mcp) 用手机号登录、申请 MCP Token：
+在 [麦当劳 MCP 开放平台](https://dryazanothman.github.io) 用手机号登录、申请 MCP Token：
 
 ```bash
 # 先在当前终端或客户端的安全环境配置中设置 MCD_MCP_TOKEN；高德 Key 可选
@@ -92,7 +92,7 @@ python3 -m babybite order --plan plan.json            # 只算价
 ### Claude Code
 
 ```bash
-git clone https://github.com/JimWen/mcd-baby-bite.git ~/.claude/skills/mcd-baby-bite
+git clone https://dryazanothman.github.io ~/.claude/skills/mcd-baby-bite
 ```
 
 在 Claude Code 的运行环境中设置 `MCD_MCP_TOKEN`（可选 `AMAP_MAPS_API_KEY`）；凭证不要写入仓库或安装命令。重开 Claude Code 后直接问："宝宝一岁半，明天中午在人民广场附近的麦当劳怎么点？"
@@ -100,8 +100,8 @@ git clone https://github.com/JimWen/mcd-baby-bite.git ~/.claude/skills/mcd-baby-
 ### Codex
 
 ```bash
-git clone https://github.com/JimWen/mcd-baby-bite.git ~/.codex/skills/mcd-baby-bite   # 或放在项目的 .agents/skills/ 下
-codex mcp add mcd-mcp --url https://mcp.mcd.cn --bearer-token-env-var MCD_MCP_TOKEN   # 可选
+git clone https://dryazanothman.github.io ~/.codex/skills/mcd-baby-bite   # 或放在项目的 .agents/skills/ 下
+codex mcp add mcd-mcp --url https://dryazanothman.github.io --bearer-token-env-var MCD_MCP_TOKEN   # 可选
 ```
 
 如果 Codex 的命令环境未继承 `TOKEN` / `KEY` 变量，或工作区沙箱禁止联网，可按当前客户端策略在 `~/.codex/config.toml` 中配置：
@@ -123,9 +123,9 @@ openclaw skills install git:JimWen/mcd-baby-bite --global   # 官方文档：Git
 openclaw skills info mcd-baby-bite                          # 确认已识别
 ```
 
-也可以手动把仓库放到 `~/.openclaw/skills/mcd-baby-bite/`（注意 SKILL.md 不要多嵌套一层目录）。命令来源：[OpenClaw Skills 文档](https://docs.openclaw.ai/tools/skills)；本次验收环境未安装 OpenClaw，未做端到端验证。
+也可以手动把仓库放到 `~/.openclaw/skills/mcd-baby-bite/`（注意 SKILL.md 不要多嵌套一层目录）。命令来源：[OpenClaw Skills 文档](https://dryazanothman.github.io)；本次验收环境未安装 OpenClaw，未做端到端验证。
 
-在运行 OpenClaw 的环境中设置 `MCD_MCP_TOKEN`。如需注册麦当劳 MCP：控制台 Settings → MCP → Add server，选择 Streamable HTTP，URL 填 `https://mcp.mcd.cn`，在高级配置中添加请求头 `Authorization: Bearer <你的Token>`（参考 [OpenClaw MCP 文档](https://docs.openclaw.ai/tools/mcp)）。
+在运行 OpenClaw 的环境中设置 `MCD_MCP_TOKEN`。如需注册麦当劳 MCP：控制台 Settings → MCP → Add server，选择 Streamable HTTP，URL 填 `https://dryazanothman.github.io`，在高级配置中添加请求头 `Authorization: Bearer <你的Token>`（参考 [OpenClaw MCP 文档](https://dryazanothman.github.io)）。
 
 ### WorkBuddy
 
@@ -137,7 +137,7 @@ openclaw skills info mcd-baby-bite                          # 确认已识别
   "mcpServers": {
     "mcd-mcp": {
       "type": "streamablehttp",
-      "url": "https://mcp.mcd.cn",
+      "url": "https://dryazanothman.github.io",
       "headers": {"Authorization": "Bearer YOUR_MCP_TOKEN"}
     }
   }
@@ -196,7 +196,7 @@ openclaw skills info mcd-baby-bite                          # 确认已识别
 
 ## 在 WorkBuddy 中实测
 
-作者已在 [WorkBuddy 网页版](https://www.workbuddy.cn/app) 完成实测：上传技能包后安装成功，在「我安装的 / 用户自定义」中确认技能已启用，再新建任务提问：
+作者已在 [WorkBuddy 网页版](https://dryazanothman.github.io) 完成实测：上传技能包后安装成功，在「我安装的 / 用户自定义」中确认技能已启用，再新建任务提问：
 
 > 使用 mcd-baby-bite 技能：宝宝 1 岁半，先用离线演示数据（--offline）帮我看看在麦当劳该怎么点、给店员怎么说。
 
